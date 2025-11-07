@@ -1,0 +1,13 @@
+/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_cpp/CMakeFiles/uninstall.dir
+/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_cpp/CMakeFiles/sim_pubsub_cpp_uninstall.dir
+/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_cpp/CMakeFiles/pub_msg.dir
+/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_cpp/CMakeFiles/sub_msg.dir
+/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_cpp/CMakeFiles/publisher_cpp.dir
+/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_cpp/CMakeFiles/subscriber_cpp.dir
+/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_cpp/CMakeFiles/test.dir
+/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_cpp/CMakeFiles/edit_cache.dir
+/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_cpp/CMakeFiles/rebuild_cache.dir
+/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_cpp/CMakeFiles/list_install_components.dir
+/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_cpp/CMakeFiles/install.dir
+/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_cpp/CMakeFiles/install/local.dir
+/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_cpp/CMakeFiles/install/strip.dir

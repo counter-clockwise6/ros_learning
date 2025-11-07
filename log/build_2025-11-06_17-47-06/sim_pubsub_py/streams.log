@@ -1,0 +1,27 @@
+[0.304s] Invoking command in '/home/senad/WORK_SPACE/ros_learn_ws/src/sim_pubsub_py': CMAKE_PREFIX_PATH=/home/senad/WORK_SPACE/ros_learn_ws/install/my_msgs:/home/senad/WORK_SPACE/ros_learn_ws/install/sim_pubsub_cpp PYTHONPATH=/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/senad/WORK_SPACE/ros_learn_ws/install/sim_pubsub_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sim_pubsub_py build --build-base /home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_py/build install --record /home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_py/install.log --single-version-externally-managed install_data
+[0.423s] running egg_info
+[0.423s] writing ../../build/sim_pubsub_py/sim_pubsub_py.egg-info/PKG-INFO
+[0.423s] writing dependency_links to ../../build/sim_pubsub_py/sim_pubsub_py.egg-info/dependency_links.txt
+[0.424s] writing entry points to ../../build/sim_pubsub_py/sim_pubsub_py.egg-info/entry_points.txt
+[0.424s] writing requirements to ../../build/sim_pubsub_py/sim_pubsub_py.egg-info/requires.txt
+[0.424s] writing top-level names to ../../build/sim_pubsub_py/sim_pubsub_py.egg-info/top_level.txt
+[0.425s] reading manifest file '../../build/sim_pubsub_py/sim_pubsub_py.egg-info/SOURCES.txt'
+[0.425s] writing manifest file '../../build/sim_pubsub_py/sim_pubsub_py.egg-info/SOURCES.txt'
+[0.425s] running build
+[0.425s] running build_py
+[0.425s] copying sim_pubsub_py/pub_service.py -> /home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_py/build/lib/sim_pubsub_py
+[0.425s] running install
+[0.425s] running install_lib
+[0.426s] copying /home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_py/build/lib/sim_pubsub_py/pub_service.py -> /home/senad/WORK_SPACE/ros_learn_ws/install/sim_pubsub_py/lib/python3.10/site-packages/sim_pubsub_py
+[0.426s] byte-compiling /home/senad/WORK_SPACE/ros_learn_ws/install/sim_pubsub_py/lib/python3.10/site-packages/sim_pubsub_py/pub_service.py to pub_service.cpython-310.pyc
+[0.427s] running install_data
+[0.427s] running install_egg_info
+[0.428s] removing '/home/senad/WORK_SPACE/ros_learn_ws/install/sim_pubsub_py/lib/python3.10/site-packages/sim_pubsub_py-0.0.0-py3.10.egg-info' (and everything under it)
+[0.428s] Copying ../../build/sim_pubsub_py/sim_pubsub_py.egg-info to /home/senad/WORK_SPACE/ros_learn_ws/install/sim_pubsub_py/lib/python3.10/site-packages/sim_pubsub_py-0.0.0-py3.10.egg-info
+[0.428s] running install_scripts
+[0.442s] Installing pub_service_py script to /home/senad/WORK_SPACE/ros_learn_ws/install/sim_pubsub_py/lib/sim_pubsub_py
+[0.443s] Installing publisher_py script to /home/senad/WORK_SPACE/ros_learn_ws/install/sim_pubsub_py/lib/sim_pubsub_py
+[0.443s] Installing sub_service_py script to /home/senad/WORK_SPACE/ros_learn_ws/install/sim_pubsub_py/lib/sim_pubsub_py
+[0.443s] Installing subscriber_py script to /home/senad/WORK_SPACE/ros_learn_ws/install/sim_pubsub_py/lib/sim_pubsub_py
+[0.443s] writing list of installed files to '/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_py/install.log'
+[0.458s] Invoked command in '/home/senad/WORK_SPACE/ros_learn_ws/src/sim_pubsub_py' returned '0': CMAKE_PREFIX_PATH=/home/senad/WORK_SPACE/ros_learn_ws/install/my_msgs:/home/senad/WORK_SPACE/ros_learn_ws/install/sim_pubsub_cpp PYTHONPATH=/home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/senad/WORK_SPACE/ros_learn_ws/install/sim_pubsub_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sim_pubsub_py build --build-base /home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_py/build install --record /home/senad/WORK_SPACE/ros_learn_ws/build/sim_pubsub_py/install.log --single-version-externally-managed install_data
