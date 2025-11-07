@@ -1,4 +1,0 @@
-source;share/sim_pubsub_cpp/local_setup.bash
-source;share/sim_pubsub_cpp/local_setup.dsv
-source;share/sim_pubsub_cpp/local_setup.sh
-source;share/sim_pubsub_cpp/local_setup.zsh

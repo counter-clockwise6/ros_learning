@@ -1,6 +1,0 @@
-[console_scripts]
-pub_service_py = sim_pubsub_py.pub_service:main
-publisher_py = sim_pubsub_py.publisher:main
-sub_service_py = sim_pubsub_py.sub_service:main
-subscriber_py = sim_pubsub_py.subscriber:main
-
